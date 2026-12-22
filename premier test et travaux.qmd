@@ -1,0 +1,116 @@
+---
+title: "premier travaux et tests"
+author: "gauthier"
+format: html
+editor: visual
+---
+
+## Quarto
+
+Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+
+## Running Code
+
+When you click the **Render** button a document will be generated that includes both content and the output of embedded code. You can embed code like this:
+
+```{r}
+1 + 1
+```
+
+You can add options to executable code like this
+
+```{r}
+#| echo: false
+```
+
+```{r}
+library(readxl)
+library(ggplot2)
+library(scales)
+library(dplyr)
+library(tidyr)
+library(stringr)
+library(zoo)
+
+# ===================================================================================================================
+### Récupération et mise en forme du panel PIB 
+# ===================================================================================================================
+
+GDP <- read_excel("OECD.SDD.NAD,DSD_NAMAIN1@DF_QNA_EXPENDITURE_GROWTH_G20,1.1,filtered,2026-12-21 17-07-19.xlsx", na = "skip", skip = 3)
+GDP<-GDP[1:265]
+
+dates_vec <- GDP %>%
+  slice(2) %>%
+  unlist(use.names = FALSE) %>%
+  as.character() %>%
+  str_replace_all("[\u2013\u2014]", "-") %>% # remplace en-dash / em-dash par "-"
+  str_trim()
+
+countries_df <- GDP %>%
+  slice(4:9) %>%
+  rename(country = 1) %>%
+  select(-2) %>% # supprime la colonne "...2" (que des NA)
+  filter(
+    !is.na(country),
+    !str_starts(country, "©"),
+    !country %in% c("Time period", "Reference area")
+  )
+
+# Appliquer les noms de colonnes (colonne 1 = country, reste = dates)
+valid_dates <- dates_vec[-c(1, 2)]
+colnames(countries_df) <- c("country", make.unique(valid_dates))
+
+# 3. Passer en format panel (long) + parser les dates trimestrielles
+panel_gdp <- countries_df %>%
+  pivot_longer(
+    cols = -country,
+    names_to = "period",
+    values_to = "gdp_qoq_raw"
+  ) %>%
+  mutate(
+    period = str_remove(period, "\\.\\.\\.[0-9]+$"), # au cas où make.unique a ajouté un suffixe
+    period = str_replace_all(period, "[\u2013\u2014]", "-"),
+    # Gestion éventuelle des virgules décimales et tirets typographiques sur les nombres
+    gdp_qoq = gdp_qoq_raw %>%
+      as.character() %>%
+      str_replace_all("[\u2212\u2013\u2014]", "-") %>%
+      str_replace(",", ".") %>%
+      na_if("NA") %>%
+      as.numeric(),
+    # Conversion en trimestre R (ex: 1960-Q2 -> 1960 Q2)
+    yq = suppressWarnings(as.yearqtr(str_replace(period, "-", " "), format = "%Y Q%q")),
+    date_qtr = as.Date(yq) # 1er jour du trimestre (utile pour ggplot2 / jointures)
+  ) %>%
+  filter(!is.na(yq)) %>%
+  select(country, period, yq, date_qtr, gdp_qoq) %>%
+  arrange(country, yq)
+
+# ===================================================================================================================
+### Graphe GDP juste pour voir ###
+# ===================================================================================================================
+
+ggplot(panel_gdp, aes(x = date_qtr, y = gdp_qoq, color = country)) +
+  geom_hline(yintercept = 0, linetype = "dashed", color = "grey50", linewidth = 0.4) +
+  geom_line(linewidth = 0.7, alpha = 0.9) +
+  scale_x_date(date_breaks = "5 years", date_labels = "%Y") +
+  labs(
+    title = "Croissance trimestrielle du PIB réel par pays",
+    subtitle = "Variation période sur période (volume chaîné), 1960–présent",
+    x = "Trimestre",
+    y = "Taux de croissance (% QoQ)",
+    color = "Pays",
+    caption = "Source : OCDE (formatage panel R)"
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(
+    legend.position = "bottom",
+    panel.grid.minor = element_blank(),
+    plot.title = element_text(face = "bold")
+  )
+
+```
+
+```{2 * 2}
+```
+
+The `echo: false` option disables the printing of code (only output is displayed).
