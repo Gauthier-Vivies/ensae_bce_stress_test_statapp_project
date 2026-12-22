@@ -1,0 +1,224 @@
+annee,variable,nom,adverse_1,adverse_2,adverse_3,unite,ecart_par_rapport_a
+2011,Stock prices,Belgium,-14.2,-14.2,,%,central
+2011,Stock prices,Bulgaria,-8.1,-8.1,,%,central
+2011,Stock prices,Czech Republic,-10.0,-10.0,,%,central
+2011,Stock prices,Denmark,-7.4,-7.4,,%,central
+2011,Stock prices,Germany,-13.4,-13.4,,%,central
+2011,Stock prices,Estonia,-14.5,-14.5,,%,central
+2011,Stock prices,Ireland,-23.1,-23.1,,%,central
+2011,Stock prices,Greece,-21.5,-21.5,,%,central
+2011,Stock prices,Spain,-20.7,-20.7,,%,central
+2011,Stock prices,France,-14.0,-14.0,,%,central
+2011,Stock prices,Italy,-14.5,-14.5,,%,central
+2011,Stock prices,Cyprus,-14.5,-14.5,,%,central
+2011,Stock prices,Latvia,-14.5,-14.5,,%,central
+2011,Stock prices,Lithuania,-14.5,-14.5,,%,central
+2011,Stock prices,Luxembourg,-14.2,-14.2,,%,central
+2011,Stock prices,Hungary,-22.6,-22.6,,%,central
+2011,Stock prices,Malta,-14.5,-14.5,,%,central
+2011,Stock prices,Netherlands,-13.0,-13.0,,%,central
+2011,Stock prices,Austria,-16.6,-16.6,,%,central
+2011,Stock prices,Poland,-10.9,-10.9,,%,central
+2011,Stock prices,Portugal,-11.7,-11.7,,%,central
+2011,Stock prices,Romania,-11.7,-11.7,,%,central
+2011,Stock prices,Slovenia,-6.2,-6.2,,%,central
+2011,Stock prices,Slovakia,-6.2,-6.2,,%,central
+2011,Stock prices,Finland,-14.7,-14.7,,%,central
+2011,Stock prices,Sweden,-12.3,-12.3,,%,central
+2011,Stock prices,United Kingdom,-12.8,-12.8,,%,central
+2011,Stock prices,Euro area,-15.0,-15.0,,%,central
+2011,Stock prices,Non Euro Area,-12.2,-12.2,,%,central
+2011,Stock prices,European Union,-14.3,-14.3,,%,central
+2011,Foreign demand,Oil prices,0.0,0.0,,%,central
+2011,Foreign demand,Non-oil commodity prices,0.0,0.0,,%,central
+2014,Stock prices,Belgium,-19.6,-19.5,-24.1,%,central
+2014,Stock prices,Bulgaria,-14.6,-13.0,-15.5,%,central
+2014,Stock prices,Czech Republic,-16.6,-13.0,-13.2,%,central
+2014,Stock prices,Denmark,-15.5,-12.7,-13.4,%,central
+2014,Stock prices,Germany,-14.6,-13.0,-15.5,%,central
+2014,Stock prices,Estonia,-14.6,-13.0,-15.5,%,central
+2014,Stock prices,Croatia,-14.6,-13.0,-15.5,%,central
+2014,Stock prices,Ireland,-17.1,-14.5,-16.0,%,central
+2014,Stock prices,Greece,-19.8,-20.6,-26.6,%,central
+2014,Stock prices,Spain,-23.4,-21.1,-24.9,%,central
+2014,Stock prices,France,-20.1,-16.7,-18.1,%,central
+2014,Stock prices,Italy,-20.3,-17.7,-20.4,%,central
+2014,Stock prices,Cyprus,-19.8,-20.6,-26.6,%,central
+2014,Stock prices,Latvia,-14.6,-13.0,-15.5,%,central
+2014,Stock prices,Lithuania,-14.6,-13.0,-15.5,%,central
+2014,Stock prices,Luxembourg,-18.2,-15.8,-18.0,%,central
+2014,Stock prices,Hungary,-13.1,-11.1,-12.7,%,central
+2014,Stock prices,Malta,-18.2,-15.8,-18.0,%,central
+2014,Stock prices,Netherlands,-20.4,-20.0,-23.9,%,central
+2014,Stock prices,Austria,-16.8,-13.5,-14.3,%,central
+2014,Stock prices,Poland,-11.9,-9.8,-10.8,%,central
+2014,Stock prices,Portugal,-17.3,-18.0,-23.1,%,central
+2014,Stock prices,Romania,-14.6,-13.0,-15.5,%,central
+2014,Stock prices,Slovenia,-14.6,-13.0,-15.5,%,central
+2014,Stock prices,Slovakia,-14.6,-13.0,-15.5,%,central
+2014,Stock prices,Finland,-18.4,-18.0,-21.7,%,central
+2014,Stock prices,Sweden,-18.8,-15.7,-17.5,%,central
+2014,Stock prices,United Kingdom,-19.1,-15.2,-15.9,%,central
+2014,Stock prices,Euro area,-18.3,-15.9,-18.1,%,central
+2014,Stock prices,European Union,-18.6,-16.6,-19.2,%,central
+2014,Foreign demand,EU foreign demand,-5.5,-11.3,-11.7,%,central
+2014,Foreign demand,Oil prices,0.0,0.0,0.0,%,central
+2014,Foreign demand,Non-oil commodity prices,0.0,0.0,0.0,%,central
+2014,Exchange rates,EURCZK,15.0,15.0,15.0,%,central
+2014,Exchange rates,EURHRK,15.0,15.0,15.0,%,central
+2014,Exchange rates,EURHUF,25.0,25.0,25.0,%,central
+2014,Exchange rates,EURPLN,25.0,25.0,25.0,%,central
+2014,Exchange rates,EURRON,15.0,15.0,15.0,%,central
+2016,Stock prices,Belgium,-25.5,-24.3,-16.1,%,central
+2016,Stock prices,Bulgaria,-10.3,-12.4,-8.2,%,central
+2016,Stock prices,Czech Republic,-23.3,-20.9,-13.9,%,central
+2016,Stock prices,Denmark,-20.4,-22.0,-14.6,%,central
+2016,Stock prices,Germany,-24.6,-25.6,-17.0,%,central
+2016,Stock prices,Estonia,-14.1,-16.9,-11.2,%,central
+2016,Stock prices,Ireland,-25.6,-25.0,-16.6,%,central
+2016,Stock prices,Greece,-26.4,-23.6,-15.7,%,central
+2016,Stock prices,Spain,-26.0,-24.9,-16.6,%,central
+2016,Stock prices,France,-28.0,-26.5,-17.6,%,central
+2016,Stock prices,Croatia,-12.1,-14.7,-9.7,%,central
+2016,Stock prices,Italy,-28.8,-25.3,-16.8,%,central
+2016,Stock prices,Cyprus,-21.4,-23.1,-15.4,%,central
+2016,Stock prices,Latvia,-10.0,-10.3,-6.8,%,central
+2016,Stock prices,Lithuania,-12.2,-15.2,-10.1,%,central
+2016,Stock prices,Luxembourg,-22.1,-20.7,-13.7,%,central
+2016,Stock prices,Hungary,-17.4,-19.9,-13.2,%,central
+2016,Stock prices,Malta,-11.2,-13.8,-9.2,%,central
+2016,Stock prices,Netherlands,-25.5,-25.5,-16.9,%,central
+2016,Stock prices,Austria,-30.5,-25.4,-16.9,%,central
+2016,Stock prices,Poland,-19.4,-19.9,-13.2,%,central
+2016,Stock prices,Portugal,-24.0,-20.3,-13.5,%,central
+2016,Stock prices,Romania,-18.6,-22.1,-14.7,%,central
+2016,Stock prices,Slovenia,-9.8,-12.1,-8.0,%,central
+2016,Stock prices,Slovakia,-11.4,-13.4,-8.9,%,central
+2016,Stock prices,Finland,-23.0,-25.4,-16.9,%,central
+2016,Stock prices,Sweden,-23.9,-24.7,-16.4,%,central
+2016,Stock prices,United Kingdom,-25.3,-24.6,-16.3,%,central
+2016,Stock prices,Euro area,-26.2,-25.2,-16.7,%,central
+2016,Stock prices,European Union,-25.4,-24.7,-16.4,%,central
+2016,Exchange rates,EURCZK,8.4,13.5,13.5,%,central
+2016,Exchange rates,EURHRK,6.3,10.0,10.0,%,central
+2016,Exchange rates,EURHUF,14.5,23.2,23.2,%,central
+2016,Exchange rates,EURPLN,15.0,24.0,24.0,%,central
+2016,Exchange rates,EURRON,5.0,8.0,8.0,%,central
+2016,Exchange rates,EURCHF,-14.2,-22.8,-22.8,%,central
+2016,Foreign demand,Euro area foreign demand,-5.5,-6.7,-5.2,%,central
+2016,Foreign demand,EU foreign demand,-6.3,-7.9,-6.5,%,central
+2016,Foreign demand,Oil prices,-48.0,-44.0,-44.0,%,central
+2018,Stock prices,Belgium,-27.8,-25.4,-20.1,%,central
+2018,Stock prices,Bulgaria,-24.2,-22.1,-17.5,%,central
+2018,Stock prices,Czech Republic,-23.5,-21.4,-17.0,%,central
+2018,Stock prices,Denmark,-24.9,-22.7,-18.0,%,central
+2018,Stock prices,Germany,-30.6,-27.9,-22.1,%,central
+2018,Stock prices,Estonia,-22.3,-20.4,-16.2,%,central
+2018,Stock prices,Ireland,-29.7,-27.1,-21.4,%,central
+2018,Stock prices,Greece,-30.9,-28.2,-22.2,%,central
+2018,Stock prices,Spain,-33.8,-30.8,-24.3,%,central
+2018,Stock prices,France,-32.2,-29.4,-23.2,%,central
+2018,Stock prices,Croatia,-23.5,-21.4,-17.0,%,central
+2018,Stock prices,Italy,-34.6,-31.5,-24.9,%,central
+2018,Stock prices,Cyprus,-29.6,-27.0,-21.3,%,central
+2018,Stock prices,Latvia,-23.6,-21.5,-17.1,%,central
+2018,Stock prices,Lithuania,-11.0,-10.1,-8.1,%,central
+2018,Stock prices,Luxembourg,-25.8,-23.6,-18.7,%,central
+2018,Stock prices,Hungary,-28.3,-25.8,-20.4,%,central
+2018,Stock prices,Malta,-21.5,-19.7,-15.6,%,central
+2018,Stock prices,Netherlands,-29.6,-27.0,-21.3,%,central
+2018,Stock prices,Austria,-32.2,-29.4,-23.2,%,central
+2018,Stock prices,Poland,-23.6,-21.6,-17.1,%,central
+2018,Stock prices,Portugal,-29.0,-26.5,-20.9,%,central
+2018,Stock prices,Romania,-18.4,-16.8,-13.4,%,central
+2018,Stock prices,Slovenia,-22.1,-20.2,-16.0,%,central
+2018,Stock prices,Slovakia,-21.2,-19.3,-15.3,%,central
+2018,Stock prices,Finland,-27.5,-25.1,-19.9,%,central
+2018,Stock prices,Sweden,-26.4,-24.1,-19.0,%,central
+2018,Stock prices,United Kingdom,-27.0,-24.6,-19.5,%,central
+2018,Stock prices,Euro area,-31.4,-28.7,-22.6,%,central
+2018,Stock prices,European Union,-29.9,-27.2,-21.5,%,central
+2018,Stock prices,Norway,-27.7,-25.1,-19.7,%,central
+2018,Stock prices,United States,-41.4,-33.9,-23.4,%,central
+2018,Stock prices,Switzerland,-21.0,-17.2,-11.9,%,central
+2018,Stock prices,Türkiye,-28.5,-23.3,-16.1,%,central
+2018,Stock prices,Russia,-36.9,-30.2,-20.9,%,central
+2018,Stock prices,China,-32.3,-26.4,-18.3,%,central
+2018,Stock prices,Brazil,-29.1,-23.8,-16.5,%,central
+2018,Stock prices,Mexico,-21.0,-17.2,-11.9,%,central
+2018,Stock prices,Chile,-17.8,-14.6,-10.1,%,central
+2018,Exchange rates,EURCZK,8.0,6.7,4.7,%,central
+2018,Exchange rates,EURHRK,14.6,12.2,8.6,%,central
+2018,Exchange rates,EURHUF,11.6,9.8,6.8,%,central
+2018,Exchange rates,EURPLN,10.7,9.0,6.3,%,central
+2018,Exchange rates,EURRON,7.4,6.2,4.4,%,central
+2018,Exchange rates,EURCHF,-8.0,-6.7,-4.7,%,central
+2018,Exchange rates,EURUSD,0.0,0.0,0.0,%,central
+2018,Foreign demand,Oil prices,-0.6,-4.3,-9.9,%,central
+2018,Foreign demand,Non-oil commodity prices,-1.6,-4.9,-8.7,%,central
+2018,Foreign demand,Metal prices,-0.2,-2.6,-8.0,%,central
+2018,Foreign demand,EU foreign demand,-6.6,-9.3,-7.6,%,central
+2018,Foreign demand,Euro area foreign demand,-5.7,-8.1,-6.4,%,central
+2018,Foreign demand,Non-euro area competitor's export prices,-0.4,-3.5,-8.1,%,central
+2018,Itraxx,iTraxx Overall 5y,80.0,82.0,77.0,points de base,central
+2018,Itraxx,iTraxx Crossover 5y,315.0,321.0,303.0,points de base,central
+2018,Itraxx,iTraxx HiVol 5y,114.0,116.0,110.0,points de base,central
+2018,Itraxx,iTraxx Non-financials 5y,78.0,80.0,76.0,points de base,central
+2018,Itraxx,iTraxx Sub-financials 5y,199.0,203.0,192.0,points de base,central
+2020,Stock prices,European Union,-25,-20.0,-4.0,%,depart
+2020,Stock prices,Norway,-25,-20.0,-4.0,%,depart
+2020,Stock prices,United States,-25,-20.0,-4.0,%,depart
+2020,Stock prices,Japan,-25,-20.0,-4.0,%,depart
+2020,Stock prices,Canada,-25,-20.0,-4.0,%,depart
+2020,Stock prices,Switzerland,-25,-20.0,-4.0,%,depart
+2020,Stock prices,Australia & New Zealand,-25,-20.0,-4.0,%,depart
+2020,Stock prices,Rest of the world,-40,-32.0,-6.4,%,depart
+2020,Foreign demand,Oil prices,-3.9,-10.0,-4.7,%,depart
+2020,Foreign demand,Non-oil commodity prices,-14.5,-12.8,-8.9,%,depart
+2020,Foreign demand,Metal prices,-19.5,-8.0,-7.6,%,depart
+2020,Foreign demand,EU foreign demand,-7.8,-15.1,-14.6,%,depart
+2020,Foreign demand,Euro area foreign demand,-8.1,-15.5,-15.0,%,depart
+2021,Stock prices,European Union,-50,-45.0,-35.0,%,depart
+2021,Stock prices,United Kingdom,-50,-45.0,-35.0,%,depart
+2021,Stock prices,Norway,-50,-45.0,-35.0,%,depart
+2021,Stock prices,United States,-50,-45.0,-35.0,%,depart
+2021,Stock prices,Japan,-50,-45.0,-35.0,%,depart
+2021,Stock prices,Canada,-50,-45.0,-35.0,%,depart
+2021,Stock prices,Switzerland,-50,-45.0,-35.0,%,depart
+2021,Stock prices,Australia & New Zealand,-50,-45.0,-35.0,%,depart
+2021,Stock prices,Rest of the world,-65,-58.0,-40.0,%,depart
+2021,Foreign demand,Oil prices,-5.618359060333147,-5.047713310561644,-5.326099302141158,%,depart
+2021,Foreign demand,Non-oil commodity prices,-21.019908509352465,-22.7402862469066,-14.60126219857431,%,depart
+2021,Foreign demand,Metal prices,-21.10506537171953,-29.993397138120784,-23.47356867291799,%,depart
+2021,Foreign demand,EU foreign demand,-6.788383617825197,-10.258531090857844,-12.762329101730876,%,depart
+2021,Foreign demand,Euro area foreign demand,-8.743061512482667,-11.619591470052281,-13.214642830662894,%,depart
+2023,Stock prices,European Union,-55.29044328591485,-48.38065624449147,-43.43250161038319,%,depart
+2023,Stock prices,Norway,-49.7148057266795,-40.93794590636639,-36.48684616136921,%,depart
+2023,Stock prices,United Kingdom,-58.43718542438385,-50.836674784322206,-45.587088092441,%,depart
+2023,Stock prices,United States,-58.47052476309151,-50.45653811614893,-45.01741902175931,%,depart
+2023,Stock prices,Japan,-48.86360812284838,-40.186925651736466,-37.93688703074394,%,depart
+2023,Stock prices,Canada,-52.955327321466186,-45.69725519438673,-40.771177770746895,%,depart
+2023,Stock prices,Switzerland,-42.66069600283659,-38.66703504933288,-35.42492985972267,%,depart
+2023,Stock prices,Australia & New Zealand,-50.66580487430401,-44.06237893194936,-39.178426230866926,%,depart
+2023,Stock prices,Rest of the world,-53.3023139180471,-46.066530563044736,-41.12895680706301,%,depart
+2023,Foreign demand,Oil prices,53.86916351999998,41.42863435740088,41.42863435740088,%,depart
+2023,Foreign demand,Other non-energy commodity prices,29.539304863025194,34.85688789339952,34.85688789339952,%,depart
+2023,Foreign demand,Metal prices,43.01947595471472,53.91712063328195,81.41260906236633,%,depart
+2023,Foreign demand,Gas prices (level in EUR/MWh),180,180.0,180.0,EUR/MWh,
+2023,Foreign demand,EU foreign demand,-7.588085283548468,-13.48612688905635,-16.528458845894672,%,depart
+2023,Foreign demand,Euro area foreign demand,-8.621642106429457,-14.413685718242803,-17.51046328133778,%,depart
+2025,Stock prices,European Union,-50.4476333963826,-45.928029920400675,-41.813337719831985,%,depart
+2025,Stock prices,Norway,-41.64711548742232,-38.63740535761945,-35.84519780775332,%,depart
+2025,Stock prices,United Kingdom,-51.71652341121604,-47.9791278541112,-44.51182248538197,%,depart
+2025,Stock prices,United States,-60.73508434,-56.34594486579717,-52.27399512687421,%,depart
+2025,Stock prices,Japan,-34.72907344399876,-32.21930913211891,-29.890917839341995,%,depart
+2025,Stock prices,Canada,-35.15202294405884,-32.6116933606151,-30.254945655312174,%,depart
+2025,Stock prices,Switzerland,-42.94192498405351,-39.83864291745341,-36.95962558953137,%,depart
+2025,Stock prices,Australia & New Zealand,-39.51651315949244,-36.660775167589215,-34.01141265839835,%,depart
+2025,Stock prices,Rest of the world,-65.76256443,-61.01010428935571,-56.601089961449624,%,depart
+2025,Foreign demand,Oil prices,57.087085514181275,56.097853153220186,45.07973972409475,%,depart
+2025,Foreign demand,Other non-energy commodity prices,22.54521727224546,21.681866501704846,16.916398483566113,%,depart
+2025,Foreign demand,Metal prices,48.312695970131216,49.40905553816166,39.34136480601258,%,depart
+2025,Foreign demand,Gas prices,65.30578512396693,70.44744695955995,56.02795621037688,%,depart
+2025,Foreign demand,EU foreign demand,-9.051913175757909,-17.04325639152946,-20.957954949285494,%,depart
+2025,Foreign demand,Euro area foreign demand,-8.819234812284382,-16.726592698511233,-20.815521907832718,%,depart
