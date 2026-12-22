@@ -1,3 +1,18 @@
+# =============================================================================================================
+# CE QUE FAIT LE CODE
+#   Il lit le scénario macroéconomique du stress test 2014 dans le PDF, où les tableaux sont des images.
+#   Pas besoin de lancer ce fichier : il est appelé par Import_EBA_scenario.py et par lire_2014_marches.py.
+#
+# OUTPUT : la fonction stress_test_2014() renvoie un tableau, sans créer de fichier.
+#   Une ligne = un pays (30 lignes, avec la zone euro et l'UE). Colonnes : annee, puis variable_scénario_année (ex : GDP_adverse_2014).
+#
+# COMMENT
+#   1. On transforme l'image de la page en pixels noirs et blancs.
+#   2. On découpe chaque case du tableau, dont la position a été relevée à la main (voir `TABLEAUX`).
+#   3. On découpe la case en symboles, et on retrouve chaque chiffre grâce à son dessin (voir `DICTIONNAIRE`).
+#   4. On contrôle le résultat : central + écart doit donner l'adverse, à l'arrondi près.
+# =============================================================================================================
+
 """
 Lecture du stress test EBA 2014.
 

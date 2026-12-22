@@ -1,10 +1,29 @@
-# Ce fichier importe les variables de marché et de commerce mondial des scénarios EBA, de 2011 à 2025.
+# =============================================================================================================
+# CE QUE FAIT LE CODE
+#   Il importe les variables de marché et de commerce mondial des scénarios EBA : taux swap, iTraxx, taux de change,
+#   actions, matières premières et demande étrangère. Stress tests 2011, 2014, 2016, 2018, 2020, 2021, 2023 et 2025.
 #
-# Output : deux fichiers, avec une ligne par stress test et par nom (une devise, un indice, une matière première...)
-#   - EBA_marches_niveaux.csv    : les variables données en central et en adverse
-#   - EBA_marches_deviations.csv : les variables données seulement en écart (au point de départ ou au central)
+# OUTPUT : deux fichiers, avec une ligne par stress test et par nom (une devise, un indice, une matière première...)
+#   - Data/EBA_import/EBA_marches_niveaux.csv    : les variables données en central et en adverse (1655 lignes)
+#   - Data/EBA_import/EBA_marches_deviations.csv : les variables données seulement en écart (223 lignes).
+#     Les colonnes `unite` et `ecart_par_rapport_a` disent comment lire l'écart (au point de départ ou au central).
+#   Pour les taux swap, il y a une ligne par devise et par maturité.
+#   Les chiffres 1, 2, 3 à la fin des colonnes = 1re, 2e et 3e année du scénario (pour 2025 : 2025, 2026, 2027).
 #
-# Les chiffres 1, 2, 3 à la fin des colonnes = 1re, 2e et 3e année du scénario (pour 2025 : 2025, 2026, 2027)
+# COMMENT
+#   1. 2020 à 2025 : on lit les feuilles des Excel de l'EBA.
+#   2. 2011, 2016 et 2018 : on lit le texte des tableaux dans les PDF.
+#   3. 2014 : les tableaux sont des images, ils sont lus par Fichiers_EBA/lire_2014_marches.py.
+#   4. Les chiffres écrits dans le texte des PDF, sans tableau, sont recopiés à la main (voir `texte_pdf`).
+#   5. On donne le même nom à chaque ligne d'une année à l'autre (ex : EUR/USD -> EURUSD) et on enregistre.
+#
+# A SAVOIR
+#   - Gaz de 2023 : c'est un prix (EUR/MWh), pas un écart.
+#   - Taux de change de 2014 : le PDF donne un seul chiffre par devise. On suppose que le choc dure les 3 années.
+#   - Taux de change de 2011 : ils sont contre le dollar et arrondis à 0,1.
+#
+# POUR LE LANCER, depuis la racine du projet : python Data/EBA_import/Import_EBA_marches.py
+# =============================================================================================================
 
 import pandas as pd
 import pdfplumber

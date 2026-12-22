@@ -1,3 +1,18 @@
+# =============================================================================================================
+# CE QUE FAIT LE CODE
+#   Il lit deux autres tableaux en image du PDF 2014 : les actions (page 6) et les taux swap en euro (page 8).
+#   Pas besoin de lancer ce fichier : il est appelé par Import_EBA_marches.py.
+#
+# OUTPUT : deux fonctions qui renvoient un tableau, sans créer de fichier.
+#   - actions_2014() : une ligne par pays, 3 colonnes (2014, 2015, 2016), écart au central en %
+#   - swap_2014()    : une ligne par maturité, 7 colonnes (départ, 3 années en central, 3 années en adverse), en %
+#
+# COMMENT
+#   1. On réutilise les fonctions et le dictionnaire de dessins de lire_2014.py.
+#   2. On ajoute les dessins de la page 6, où l'écriture est plus petite.
+#   3. On lit chaque tableau case par case. Pour les swaps, on contrôle que central + écart = adverse.
+# =============================================================================================================
+
 """
 Stress test 2014 : lecture des actions (page 6) et des taux swap en euro (page 8).
 

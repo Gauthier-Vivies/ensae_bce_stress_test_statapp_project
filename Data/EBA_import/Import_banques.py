@@ -1,3 +1,31 @@
+# =============================================================================================================
+# CE QUE FAIT LE CODE
+#   Il importe les résultats des banques aux stress tests EBA : 2014, 2016, 2018, 2021, 2023 et 2025.
+#
+# OUTPUT : Data/EBA_import/EBA_banques.csv
+#   Une ligne = une banque et une année de stress test (406 lignes).
+#   Colonnes : LEI (identifiant unique de la banque), banque, code (pays), annee (celle du stress test),
+#   puis 7 colonnes par variable : _depart, _central_1 à _central_3, _adverse_1 à _adverse_3.
+#   Les chiffres 1, 2, 3 = 1re, 2e et 3e année du scénario (pour 2025 : 2025, 2026, 2027).
+#   Variables :
+#       CET1          = ratio de solvabilité CET1, avec les règles transitoires (en %)
+#       REA           = actifs pondérés par le risque (en millions d'euros)
+#       Resultat_net  = résultat net de l'année (en millions d'euros)
+#       Pertes_credit = dépréciations sur les crédits (en millions d'euros, une perte est négative)
+#
+# COMMENT
+#   1. Pour chaque stress test, on lit le fichier de résultats de l'EBA : Banques_import/TRA_OTH_<année>.csv.
+#   2. Dans ces fichiers, chaque variable a un code, qui change à chaque test : voir le dictionnaire `codes`.
+#      Scénario 1 = chiffres réels, 2 = central, 3 = adverse, 11 = point de départ recalculé par l'EBA.
+#   3. On fait une colonne par scénario et par année, puis on ajoute le nom et le pays de la banque.
+#      Pour 2014, ils sont dans un autre fichier : Metadata.xlsx.
+#   4. On met tous les stress tests les uns sous les autres et on enregistre.
+#
+# A SAVOIR : pour suivre une banque dans le temps, utiliser le LEI et pas le nom, qui peut changer d'un test à l'autre.
+#
+# POUR LE LANCER, depuis la racine du projet : python Data/EBA_import/Import_banques.py
+# =============================================================================================================
+
 import pandas as pd
 
 dossier = "Data/EBA_import/Banques_import/"

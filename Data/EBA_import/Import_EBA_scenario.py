@@ -1,7 +1,27 @@
-# Ce fichier importe et formate les scénarios EBA depuis 2010. 
+# =============================================================================================================
+# CE QUE FAIT LE CODE
+#   Il importe et formate les scénarios macroéconomiques des stress tests EBA, de 2009 à 2025 :
+#   2009, 2010, 2011, 2014, 2016, 2018, 2020, 2021, 2023 et 2025.
 #
-# Output : un fichier unique qui concatène tous les scènario EBA depuis ? dans le format suivant 
-# Une ligne par pays et par année où le stress test a été réalisé. 
+# OUTPUT : Data/EBA_import/EBA_scenario_pays.csv
+#   Une ligne = un pays et une année de stress test (387 lignes).
+#   Colonnes : code et pays, annee (celle du stress test), puis une colonne par variable, scénario et année.
+#       ex : GDP_adverse_2026 = croissance du PIB en 2026 dans le scénario adverse
+#   Variables (en %) :
+#       GDP = croissance du PIB              Unemployment    = taux de chômage
+#       HICP = inflation                     Long-term rates = taux d'intérêt à 10 ans
+#       RRE prices = immobilier résidentiel  CRE prices      = immobilier commercial (variation des prix)
+#   Une case vide = chiffre non publié par l'EBA, ou année que ce stress test ne couvre pas. Ce n'est pas un 0.
+#
+# COMMENT
+#   1. 2020 à 2025 : on lit les Excel de l'EBA (une feuille par variable, une ligne par pays).
+#   2. 2009 à 2011, 2016 et 2018 : on lit le texte des tableaux dans les PDF. On garde les lignes qui finissent
+#      par le bon nombre de chiffres, puis on choisit les colonnes utiles.
+#   3. 2014 : les tableaux du PDF sont des images, ils sont lus par Fichiers_EBA/lire_2014.py.
+#   4. On met tous les stress tests les uns sous les autres et on enregistre.
+#
+# POUR LE LANCER, depuis la racine du projet : python Data/EBA_import/Import_EBA_scenario.py
+# =============================================================================================================
 
 import pandas as pd
 import pdfplumber
